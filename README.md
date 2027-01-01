@@ -8,7 +8,7 @@
 
 [![Release](https://img.shields.io/github/v/release/ducky-ux1/PStream?style=flat-square&color=E50914&label=Latest%20Release)](https://github.com/ducky-ux1/PStream/releases/latest)
 [![Platforms](https://img.shields.io/badge/Platforms-PS5%20%7C%20PS4-003791?style=flat-square&logo=playstation)](https://github.com/ducky-ux1/PStream/releases/latest)
-[![License](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/badge/License-GPLv3-22C55E?style=flat-square)](LICENSE)
 
 [**Download Latest Release (v1.1.0)**](https://github.com/ducky-ux1/PStream/releases/latest) • [**Installation Guide**](INSTALLATION_GUIDE.md) • [**Report an Issue**](https://github.com/ducky-ux1/PStream/issues)
 
@@ -141,4 +141,4 @@ PStream does not host, store, archive, or distribute any media files. All metada
 
 ## License
 
-Released under the [MIT License](LICENSE).
+Released under the [GNU General Public License v3.0](LICENSE).
